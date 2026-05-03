@@ -1,0 +1,44 @@
+body{
+    background-color: #FEEAE6;
+}
+.header{
+    width: 100%;
+    height: 15%;
+    background-color: #FEEAE6;
+    /* border: 2px  solid black; */
+    border-bottom: 2px ;
+    box-shadow: 5px 5px 5pc grey;
+    border-radius: 20px 20px 20px 20px;
+}
+.img{
+    height: 80px;
+    position: relative;
+    top: 7px;
+    left: 10px;
+}
+.logo{
+    text-decoration: none;
+    font-size: 40px;
+    position: relative;
+    left: 20px;
+    bottom: 18px;
+    color: rgb(82, 32, 32);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+nav>a{
+    padding: 5%;
+    text-decoration: none;
+    font-size: larger;
+    color: rgb(43, 22, 22);
+    position: relative;
+    left: 370px;
+    bottom: 55px;
+}
+#order{
+    padding: 5px 10px;
+    width: 20px;
+    height: 5px;
+    color: white;
+    background-color: rgb(43, 29, 29);
+    border-radius: 20px 20px 20px 20px;
+}
